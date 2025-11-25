@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "46.47CPPClaudeHaiku", "46.47CPPClaudeHaiku\46.47CPPClaudeHaiku.vcxproj", "{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Debug|x64.ActiveCfg = Debug|x64
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Debug|x64.Build.0 = Debug|x64
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Debug|x86.ActiveCfg = Debug|Win32
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Debug|x86.Build.0 = Debug|Win32
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Release|x64.ActiveCfg = Release|x64
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Release|x64.Build.0 = Release|x64
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Release|x86.ActiveCfg = Release|Win32
+		{C7DA3456-86A3-423B-9D2E-63010ACD4BD6}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80321955-895F-41D4-8A2A-A21764CDD963}
+	EndGlobalSection
+EndGlobal
